@@ -1,0 +1,791 @@
+> [TransportBuilder] Using transport dbus-java-transport-junixsocket for address unix:path=C:\Users\Eldor\AppData\Local\Temp\dbus-85708975896590738887,guid=a1ba1fb43dac01e7d3fb819781d85914
+> [LegacyLauncher] Starting Legacy Launcher Stable 1.170.2+legacy
+> [LegacyLauncher] ... using bootstrap-java-dbus 1.40.4+legacy
+> [LegacyLauncher] ... with dns resolver system default
+> [LegacyLauncher] Machine info: Windows 10 (10.0) x86-64, Java 21.0.2 amd64 (x64), 16214 MB RAM, 8x CPU
+> [LegacyLauncher] Java version: JavaVersion[version=21.0.2,identifier=<null>,epoch=1,major=21,minor=0,update=2,patch=0,ea=false,release=true]
+> [LegacyLauncher] Startup time: 2026-11-30T10:16:36.746692700Z
+> [LegacyLauncher] Directory: 
+> [LegacyLauncher] Executable location: D:\Minecraft\launcher\launcher.jar
+> [LegacyLauncher] ---
+> [LegacyLauncher] Launcher configuration: 285849 code units
+> [Configuration] --settings argument: tl.properties
+> [Configuration] Reading configuration from: tl.properties
+> [Configuration] Config entries from args: ParsedConfigEntryMap{entryMap={}}
+> [Configuration] Using configuration from an external location
+> [Configuration] UUID: bc8a0ca9-cd13-47f0-a1fd-39ff704d268d
+> [Configuration] Using configuration: {jarscanner=2, minecraft.jre.change-trust-store=false, minecraft.versions.sub.old_release=true, minecraft.xmx=8192, gui.logger=global, login.account=B1nladn1, minecraft.gpu=DISCRETE, minecraft.jre.type=recommended, login.version=Forge 1.20.1, minecraft.versions.old_alpha=false, gui.font=12, minecraft.versions.old_beta=false, minecraft.deletePatchy=true, gui.window=0, minecraft.servers.promoted.ingame=false, minecraft.fullscreen=false, minecraft.versions.pending=true, minecraft.versions.release=true, bootstrap.switchToBeta=false, minecraft.mods.removeUndesirable=true, windows.gpuperf=true, minecraft.crash=true, minecraft.improvedargs.type=DEFAULT, minecraft.versions.launcher=false, minecraft.versions.snapshot=true, gui.logger.y=25, gui.alerton.modified=false, gui.logger.x=-7, minecraft.improvedargs=false, experiments.enabled=none, minecraft.servers.promoted=true, settings.version=3, gui.logger.height=1062, gui.logger.fullcommand=false, gui.notices.enabled=true, locale=en_US, minecraft.versions.sub.remote=true, gui.alerton.release=false, login.account.type=plain, minecraft.versions.modified=true, gui.direction.loginform=center, windows.dxdiag=true, connection.ssl=true, client=bc8a0ca9-cd13-47f0-a1fd-39ff704d268d, experiments.available=zgc_generational;tenuring;max_xms;updated_lwjgl;updated_jna;more_gc_threads, minecraft.onlaunch=hide, minecraft.versions.only-installed=false, gui.laf.v1.state=dark, minecraft.jre.dir=D:\Minecraft\jre, gui.size=975;1062, minecraft.gamedir=D:\Minecraft\game, gui.alerton.snapshot=false, notice.promoted=true, minecraft.size=925;530, minecraft.gamedir.separate=version, gui.logger.width=655, gui.font.old=12, notice.enabled=true}
+> [LegacyLauncher] Selected locale: en_US
+> [LegacyLauncher] Logger initialized
+> [ConnectionSelector] [8575:repo.llaun.ch] Making request to https://repo.llaun.ch/versions/versions.json
+> [ConnectionSelector] [8575:repo.llaun.ch:399ms] OK
+> [RepoList] Fetching: https://repo.llaun.ch/versions/versions.json
+> [ConnectionSelector] [8575:repo.legacylauncher.ru] Skipped before making the request
+> [NoticeManager] Added 16 notices for ru_RU
+> [NoticeManager] Notice list is empty: en_US
+> [NoticeManager] Notice list is empty: tr_TR
+> [ProfileManager] Refreshing profiles from: D:\Minecraft\game\tlauncher_profiles.json
+> [VersionManager] Refreshing versions remotely...
+> [WindowsGpuPreferenceHook] Current Windows build (19045) doesn't support setting GPU preference through registry
+> [LegacyLauncher] Loaded GPU manager: Empty
+> [OfficialVersionList] Requesting official version list
+> [ConnectionSelector] [4067:repo.llaun.ch] Making request to https://repo.llaun.ch/versions/versions.json
+> [ConnectionSelector] [4067:repo.llaun.ch:2ms] OK
+> [RepoList] Fetching: https://repo.llaun.ch/versions/versions.json
+> [ConnectionSelector] [8494:launchermeta.mojang.com] Making request to https://launchermeta.mojang.com/mc/game/version_manifest.json
+> [VersionList] Got ExtraVersionList in 230 ms
+> [ConnectionSelector] [8494:launchermeta.mojang.com:322ms] OK
+> [OfficialVersionList] Got first connection available
+> [OfficialVersionList] Reading: https://launchermeta.mojang.com/mc/game/version_manifest.json
+> [OfficialVersionList] Got OfficialVersionList in 419 ms
+> [VersionManager] Versions has been refreshed (513 ms)
+> [PersonalNoticeManager] Personal notices: Payload{notices=[]}
+> [ConnectionSelector] [4067:repo.legacylauncher.ru] Skipped before making the request
+> [ConnectionSelector] [8494:proxy.llaun.ch] Skipped before making the request
+> [LoginForm] Starting launcher: null
+> [LoginForm] Calling Minecraft Launcher...
+> [MinecraftLauncher] Alternative Minecraft Launcher (13) has initialized
+> [MinecraftLauncher] Compatible with official version: 21
+> [MinecraftLauncher] Enabled experiments: 
+> [MinecraftLauncher] Collecting info...
+> [MinecraftLauncher] Is force updating: false
+> [MinecraftLauncher] Version id: Fabric 1.21.11
+> [MinecraftLauncher] Version sync info: VersionSyncInfo{id='Fabric 1.21.11',
+local=CompleteVersionCompleteVersion[id=Fabric 1.21.11,jar=1.21.11,inheritsFrom=<null>,url=<null>,time=Mon Nov 30 13:17:43 UZT 2026,releaseTime=Tue Dec 09 17:23:30 UZT 2025,downloads={client=DownloadInfo{url='https://piston-data.mojang.com/v1/objects/ba2df812c2d12e0219c489c4cd9a5e1f0760f5bd/client.jar', sha1='ba2df812c2d12e0219c489c4cd9a5e1f0760f5bd', size=31152600}, client_mappings=DownloadInfo{url='https://piston-data.mojang.com/v1/objects/031a68bebf55d824f66d6573d8c752f0e1bf232a/client.txt', sha1='031a68bebf55d824f66d6573d8c752f0e1bf232a', size=11779287}, server=DownloadInfo{url='https://piston-data.mojang.com/v1/objects/64bb6d763bed0a9f1d632ec347938594144943ed/server.jar', sha1='64bb6d763bed0a9f1d632ec347938594144943ed', size=56327581}, server_mappings=DownloadInfo{url='https://piston-data.mojang.com/v1/objects/5621e9253f05fd57872bbe7f8ddf5f9a7d525955/server.txt', sha1='5621e9253f05fd57872bbe7f8ddf5f9a7d525955', size=8678606}},assetIndex=AssetIndexInfo[id=29,url=https://piston-meta.mojang.com/v1/packages/8f8a9cb77738e3d774f5d1cd6d537182ec4efdd8/29.json,sha1=8f8a9cb77738e3d774f5d1cd6d537182ec4efdd8,size=530166,totalSize=455715016,known=true],source=LOCAL_VERSION_REPO,list=net.minecraft.launcher.updater.ExtraVersionList@4508640b,libraries=(116 items),processed=[]],
+remote=PartialVersion{id='Fabric 1.21.11', time=Sun Oct 25 16:16:20 UZT 2026, url='http://repo.llaun.ch/versions/Fabric%201.21.11.json',release=Tue Dec 09 17:23:30 UZT 2025, type=modified, source=EXTRA_VERSION_REPO, list=net.minecraft.launcher.updater.ExtraVersionList@4508640b}, isInstalled=true, hasRemote=true, isUpToDate=true}
+> [MinecraftLauncher] Selected account: B1nladn1
+> [MinecraftLauncher] Account info: Account{user=PlainUser[username=B1nladn1,displayName=B1nladn1,uuid=3c9c7dc8-6ebe-3cd1-8181-f5f846f775b2,type=plain]}
+> [MinecraftLauncher] Looking up replacement libraries for plain
+> [MinecraftLauncher] Applying patchy fix. To disable, set minecraft.deletePatchy to false in the launcher config
+> [LibraryReplaceProcessor] Refreshing libraries...
+> [ConnectionSelector] [1842:repo.llaun.ch] Making request to https://repo.llaun.ch/libraries/replace.json
+> [RepoList] Fetching: https://repo.llaun.ch/libraries/replace.json
+> [ConnectionSelector] [1842:repo.llaun.ch:328ms] OK
+> [LibraryReplaceProcessor] Got replaces: mcleaks, patchy, ely, experiment-lwjgl-update, experiment-jna-update
+> [LibraryReplaceProcessor] Refreshed successfully
+> [MinecraftLauncher] Some libraries will be replaced: patchy
+> [LibraryReplaceProcessor] Processing version Fabric 1.21.11 for type patchy
+> [LibraryReplaceProcessor] Now processing: ru.tln4:empty:0.1
+> [LibraryReplaceProcessor] ... replacing at index 28: com.mojang:patchy:2.2.10
+> [MinecraftLauncher] Family: Fabric-1.21
+> [MinecraftLauncher] Path to the game directory only contains ASCII characters.
+> [MinecraftLauncher] I reckon it's fine to use standard UTF-8
+> [MinecraftLauncher] Using standard charset: UTF-8
+> [MinecraftLauncher] Root directory: D:\Minecraft\game
+> [MinecraftLauncher] Game directory: D:\Minecraft\game\home\Fabric 1.21.11
+> [MinecraftLauncher] Options: OptionsFile[file=D:\Minecraft\game\home\Fabric 1.21.11\options.txt,fileExist=true,options={version=4671, ao=true, biomeBlendRadius=2, chunkSectionFadeInTime=0.75, cutoutLeaves=true, enableVsync=true, entityDistanceScaling=1.0, entityShadows=true, forceUnicodeFont=false, japaneseGlyphVariants=false, fov=0.5, fovEffectScale=1.0, darknessEffectScale=1.0, glintSpeed=0.5, glintStrength=0.75, graphicsPreset="fancy", prioritizeChunkUpdates=1, fullscreen=false, gamma=1.0, guiScale=3, maxAnisotropyBit=1, textureFiltering=1, maxFps=60, improvedTransparency=false, inactivityFpsLimit="afk", mipmapLevels=4, narrator=0, particles=0, reducedDebugInfo=false, renderClouds="true", cloudRange=64, renderDistance=16, simulationDistance=12, screenEffectScale=1.0, soundDevice="", vignette=true, weatherRadius=10, autoJump=false, rotateWithMinecart=false, operatorItemsTab=false, autoSuggestions=true, chatColors=true, chatLinks=true, chatLinksPrompt=true, discrete_mouse_scroll=false, invertXMouse=false, invertYMouse=false, realmsNotifications=true, showSubtitles=false, directionalAudio=false, touchscreen=false, bobView=true, toggleCrouch=false, toggleSprint=false, toggleAttack=false, toggleUse=false, sprintWindow=7, darkMojangStudiosBackground=false, hideLightningFlashes=false, hideSplashTexts=false, mouseSensitivity=0.5, damageTiltStrength=1.0, highContrast=false, highContrastBlockOutline=false, narratorHotkey=true, resourcePacks=[], incompatibleResourcePacks=[], lastServer=bounce-driven.tun.ply.gg, lang=en_us, chatVisibility=0, chatOpacity=1.0, chatLineSpacing=0.0, textBackgroundOpacity=0.5, backgroundForChatOnly=true, hideServerAddress=false, advancedItemTooltips=true, pauseOnLostFocus=true, overrideWidth=0, overrideHeight=0, chatHeightFocused=1.0, chatDelay=0.0, chatHeightUnfocused=0.4375, chatScale=1.0, chatWidth=1.0, notificationDisplayTime=1.0, useNativeTransport=true, mainHand="right", attackIndicator=1, tutorialStep=none, mouseWheelSensitivity=1.0, rawMouseInput=true, allowCursorChanges=true, glDebugVerbosity=1, skipMultiplayerWarning=true, hideMatchedNames=true, joinedFirstServer=true, syncChunkWrites=true, showAutosaveIndicator=true, allowServerListing=true, onlyShowSecureChat=false, saveChatDrafts=false, panoramaScrollSpeed=1.0, telemetryOptInExtra=false, onboardAccessibility=false, menuBackgroundBlurriness=5, startedCleanly=true, musicToast="never", musicFrequency="DEFAULT", key_key.attack=key.mouse.left, key_key.use=key.mouse.right, key_key.forward=key.keyboard.w, key_key.left=key.keyboard.a, key_key.back=key.keyboard.s, key_key.right=key.keyboard.d, key_key.jump=key.keyboard.space, key_key.sneak=key.keyboard.left.control, key_key.sprint=key.keyboard.left.shift, key_key.drop=key.keyboard.q, key_key.inventory=key.keyboard.e, key_key.chat=key.keyboard.t, key_key.playerlist=key.keyboard.tab, key_key.pickItem=key.mouse.middle, key_key.command=key.keyboard.slash, key_key.socialInteractions=key.keyboard.p, key_key.toggleGui=key.keyboard.f1, key_key.toggleSpectatorShaderEffects=key.keyboard.f4, key_key.screenshot=key.keyboard.f2, key_key.togglePerspective=key.keyboard.f5, key_key.smoothCamera=key.keyboard.unknown, key_key.fullscreen=key.keyboard.f11, key_key.spectatorOutlines=key.keyboard.unknown, key_key.spectatorHotbar=key.mouse.middle, key_key.swapOffhand=key.keyboard.f, key_key.saveToolbarActivator=key.keyboard.c, key_key.loadToolbarActivator=key.keyboard.x, key_key.advancements=key.keyboard.l, key_key.quickActions=key.keyboard.g, key_key.debug.overlay=key.keyboard.f3, key_key.debug.modifier=key.keyboard.f3, key_key.hotbar.1=key.keyboard.1, key_key.hotbar.2=key.keyboard.2, key_key.hotbar.3=key.keyboard.3, key_key.hotbar.4=key.keyboard.4, key_key.hotbar.5=key.keyboard.5, key_key.hotbar.6=key.keyboard.6, key_key.hotbar.7=key.keyboard.7, key_key.hotbar.8=key.keyboard.8, key_key.hotbar.9=key.keyboard.9, key_key.debug.reloadChunk=key.keyboard.a, key_key.debug.showHitboxes=key.keyboard.b, key_key.debug.clearChat=key.keyboard.d, key_key.debug.crash=key.keyboard.c, key_key.debug.showChunkBorders=key.keyboard.g, key_key.debug.showAdvancedTooltips=key.keyboard.h, key_key.debug.copyRecreateCommand=key.keyboard.i, key_key.debug.spectate=key.keyboard.n, key_key.debug.switchGameMode=key.keyboard.f4, key_key.debug.debugOptions=key.keyboard.f6, key_key.debug.focusPause=key.keyboard.p, key_key.debug.dumpDynamicTextures=key.keyboard.s, key_key.debug.reloadResourcePacks=key.keyboard.t, key_key.debug.profiling=key.keyboard.l, key_key.debug.copyLocation=key.keyboard.c, key_key.debug.dumpVersion=key.keyboard.v, key_key.debug.profilingChart=key.keyboard.1, key_key.debug.fpsCharts=key.keyboard.2, key_key.debug.networkCharts=key.keyboard.3, key_key.modmenu.open_menu=key.keyboard.unknown, soundCategory_master=1.0, soundCategory_music=1.0, soundCategory_record=1.0, soundCategory_weather=1.0, soundCategory_block=1.0, soundCategory_hostile=1.0, soundCategory_neutral=1.0, soundCategory_player=1.0, soundCategory_ambient=1.0, soundCategory_voice=1.0, soundCategory_ui=1.0, modelPart_cape=true, modelPart_jacket=true, modelPart_left_sleeve=true, modelPart_right_sleeve=true, modelPart_left_pants_leg=true, modelPart_right_pants_leg=true, modelPart_hat=true}]
+> [MinecraftLauncher] Checking conditions...
+> [MinecraftLauncher] jarscanner skipped: already scanned
+> [MinecraftLauncher] Checking assets...
+> [AssetsManager] Checking resources...
+> [AssetsManager] Reading from index: https://piston-meta.mojang.com/v1/packages/8f8a9cb77738e3d774f5d1cd6d537182ec4efdd8/29.json
+> [ConnectionSelector] [1366:piston-meta.mojang.com] Making request to https://piston-meta.mojang.com/v1/packages/8f8a9cb77738e3d774f5d1cd6d537182ec4efdd8/29.json
+> [ConnectionSelector] [1366:piston-meta.mojang.com:454ms] OK
+> [AssetsManager] Assets index has been saved into file: D:\Minecraft\game\assets\indexes\29.json
+> [AssetsManager] Executing fast assets comparison
+> [MinecraftLauncher] Instant state on: AssetIndex.AssetObject[compressed=false,hash=70fdc50a914cb6c3d90c6c3bae33955192303807,size=10624,reconstruct=false]
+> [ConnectionSelector] [1842:repo.legacylauncher.ru] Skipped before making the request
+> [MinecraftLauncher] Compared assets in 840 ms
+> [MinecraftLauncher] Will use JRE: JavaVersion{component='java-runtime-delta', majorVersion=21}
+> [ConnectionSelector] [7792:launchermeta.mojang.com] Making request to https://launchermeta.mojang.com/v1/products/java-runtime/2ec0cc96c44e5a76b9c8b7c39df7210883d12871/all.json
+> [ConnectionSelector] [7792:launchermeta.mojang.com:94ms] OK
+> [ConnectionSelector] [8342:piston-meta.mojang.com] Making request to https://piston-meta.mojang.com/v1/packages/cb4394a27089d19f65d5baa6cf0482c27c3c7865/manifest.json
+> [ConnectionSelector] [8342:piston-meta.mojang.com:103ms] OK
+> [JavaManager] Checking integrity of D:\Minecraft\jre\java-runtime-delta\windows-x64\java-runtime-delta
+> [ConnectionSelector] [1366:proxy.llaun.ch] Skipped before making the request
+> [ConnectionSelector] [7792:proxy.llaun.ch] Skipped before making the request
+> [ConnectionSelector] [8342:proxy.llaun.ch] Skipped before making the request
+> [MinecraftLauncher] Discovered local JRE: JavaRuntimeLocal(name=java-runtime-delta, platform=windows-x64, directory=D:\Minecraft\jre\java-runtime-delta\windows-x64)
+> [MinecraftLauncher] Latest version of required JRE is installed
+> [LibraryReplaceProcessor] Processing version Fabric 1.21.11 for type patchy
+> [LibraryReplaceProcessor] Now processing: ru.tln4:empty:0.1
+> [LibraryReplaceProcessor] ... replacing at index 28: com.mojang:patchy:2.2.10
+> [LibraryReplaceProcessor] Processing version Fabric 1.21.11 for type patchy
+> [LibraryReplaceProcessor] Now processing: ru.tln4:empty:0.1
+> [LibraryReplaceProcessor] ... replacing at index 28: com.mojang:patchy:2.2.10
+> [LibraryReplaceProcessor] Processing version Fabric 1.21.11 for type plain
+> [VersionManager] Required for version Fabric 1.21.11:
+> [MinecraftLauncher] Unpacking natives...
+> [MinecraftLauncher] Constructing process...
+> [MinecraftLauncher] Insufficient free RAM: 7313
+> [MinecraftLauncher] Will pre-allocate some memory, but might still crash
+> [JavaVersionDetector] Started process: [D:\Minecraft\jre\java-runtime-delta\windows-x64\java-runtime-delta\bin\javaw.exe, -cp, D:\Minecraft\launcher\libraries\ru\turikhay\jvd\1.0\jvd-1.0.jar, ru.turikhay.util.jvd.JavaVersionDetectorMain]
+> [JavaVersionDetector] [D:\Minecraft\jre\java-runtime-delta\windows-x64\java-runtime-delta\bin\javaw.exe] Line: $#! java: 21.0.7
+> [JavaVersionDetector] [D:\Minecraft\jre\java-runtime-delta\windows-x64\java-runtime-delta\bin\javaw.exe] Found matching line: $#! java: 21.0.7
+> [MinecraftLauncher] Will use G1 GC
+> [MinecraftLauncher] No vulnerability fix is required. Library version is 2.15.0+: 2.25
+> [MinecraftLauncher] Constructing classpath...
+> [Java4ShellMitigation] Skipping CVE-2026-114938 mitigation: -XX:-UseBASE64Intrinsics is already configured
+> [MinecraftLauncher] Half command (not escaped):
+> [MinecraftLauncher] D:\Minecraft\jre\java-runtime-delta\windows-x64\java-runtime-delta\bin\javaw.exe -Xms3656M -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:MaxGCPauseMillis=50 -XX:+AlwaysPreTouch -XX:+ParallelRefProcEnabled -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:+UseStringDeduplication -XX:MaxTenuringThreshold=1 -XX:SurvivorRatio=32 -Xmx8192M -Dfile.encoding=UTF-8 -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Xss2M -XX:+UnlockDiagnosticVMOptions -XX:-UseBASE64Intrinsics -Djava.library.path=D:\Minecraft\game\versions\Fabric 1.21.11\natives -Djna.tmpdir=D:\Minecraft\game\versions\Fabric 1.21.11\natives -Dorg.lwjgl.system.SharedLibraryExtractPath=D:\Minecraft\game\versions\Fabric 1.21.11\natives -Dio.netty.native.workdir=D:\Minecraft\game\versions\Fabric 1.21.11\natives -Dminecraft.launcher.brand=java-minecraft-launcher -Dminecraft.launcher.version=1.6.84-j -cp D:\Minecraft\game\libraries\org\ow2\asm\asm\9.10.1\asm-9.10.1.jar;D:\Minecraft\game\libraries\org\ow2\asm\asm-analysis\9.10.1\asm-analysis-9.10.1.jar;D:\Minecraft\game\libraries\org\ow2\asm\asm-commons\9.10.1\asm-commons-9.10.1.jar;D:\Minecraft\game\libraries\org\ow2\asm\asm-tree\9.10.1\asm-tree-9.10.1.jar;D:\Minecraft\game\libraries\org\ow2\asm\asm-util\9.10.1\asm-util-9.10.1.jar;D:\Minecraft\game\libraries\net\fabricmc\sponge-mixin\0.17.5+mixin.0.8.7\sponge-mixin-0.17.5+mixin.0.8.7.jar;D:\Minecraft\game\libraries\net\fabricmc\intermediary\1.21.11\intermediary-1.21.11.jar;D:\Minecraft\game\libraries\net\fabricmc\fabric-loader\0.20.1\fabric-loader-0.20.1.jar;D:\Minecraft\game\libraries\ru\legacylauncher\fabric-loader-l10n\1.0\fabric-loader-l10n-1.0.jar;D:\Minecraft\game\libraries\at\yawk\lz4\lz4-java\1.8.1\lz4-java-1.8.1.jar;D:\Minecraft\game\libraries\com\azure\azure-json\1.4.0\azure-json-1.4.0.jar;D:\Minecraft\game\libraries\com\github\oshi\oshi-core\6.9.0\oshi-core-6.9.0.jar;D:\Minecraft\game\libraries\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;D:\Minecraft\game\libraries\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;D:\Minecraft\game\libraries\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;D:\Minecraft\game\libraries\com\ibm\icu\icu4j\77.1\icu4j-77.1.jar;D:\Minecraft\game\libraries\com\microsoft\azure\msal4j\1.23.1\msal4j-1.23.1.jar;D:\Minecraft\game\libraries\com\mojang\authlib\7.0.61\authlib-7.0.61.jar;D:\Minecraft\game\libraries\com\mojang\blocklist\1.0.10\blocklist-1.0.10.jar;D:\Minecraft\game\libraries\com\mojang\brigadier\1.3.10\brigadier-1.3.10.jar;D:\Minecraft\game\libraries\com\mojang\datafixerupper\9.0.19\datafixerupper-9.0.19.jar;D:\Minecraft\game\libraries\com\mojang\jtracy\1.0.37\jtracy-1.0.37.jar;D:\Minecraft\game\libraries\com\mojang\jtracy\1.0.37\jtracy-1.0.37-natives-windows.jar;D:\Minecraft\game\libraries\com\mojang\logging\1.6.11\logging-1.6.11.jar;D:\Minecraft\game\libraries\ru\tln4\empty\0.1\empty-0.1.jar;D:\Minecraft\game\libraries\com\mojang\text2speech\1.18.11\text2speech-1.18.11.jar;D:\Minecraft\game\libraries\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;D:\Minecraft\game\libraries\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;D:\Minecraft\game\libraries\io\netty\netty-buffer\4.2.7.Final\netty-buffer-4.2.7.Final.jar;D:\Minecraft\game\libraries\io\netty\netty-codec-base\4.2.7.Final\netty-codec-base-4.2.7.Final.jar;D:\Minecraft\game\libraries\io\netty\netty-codec-compression\4.2.7.Final\netty-codec-compression-4.2.7.Final.jar;D:\Minecraft\game\libraries\io\netty\netty-codec-http\4.2.7.Final\netty-codec-http-4.2.7.Final.jar;D:\Minecraft\game\libraries\io\netty\netty-common\4.2.7.Final\netty-common-4.2.7.Final.jar;D:\Minecraft\game\libraries\io\netty\netty-handler\4.2.7.Final\netty-handler-4.2.7.Final.jar;D:\Minecraft\game\libraries\io\netty\netty-resolver\4.2.7.Final\netty-resolver-4.2.7.Final.jar;D:\Minecraft\game\libraries\io\netty\netty-transport-classes-epoll\4.2.7.Final\netty-transport-classes-epoll-4.2.7.Final.jar;D:\Minecraft\game\libraries\io\netty\netty-transport-classes-kqueue\4.2.7.Final\netty-transport-classes-kqueue-4.2.7.Final.jar;D:\Minecraft\game\libraries\io\netty\netty-transport-native-unix-common\4.2.7.Final\netty-transport-native-unix-common-4.2.7.Final.jar;D:\Minecraft\game\libraries\io\netty\netty-transport\4.2.7.Final\netty-transport-4.2.7.Final.jar;D:\Minecraft\game\libraries\it\unimi\dsi\fastutil\8.5.18\fastutil-8.5.18.jar;D:\Minecraft\game\libraries\net\java\dev\jna\jna-platform\5.17.0\jna-platform-5.17.0.jar;D:\Minecraft\game\libraries\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;D:\Minecraft\game\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;D:\Minecraft\game\libraries\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;D:\Minecraft\game\libraries\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;D:\Minecraft\game\libraries\org\apache\logging\log4j\log4j-api\2.25.2\log4j-api-2.25.2.jar;D:\Minecraft\game\libraries\org\apache\logging\log4j\log4j-core\2.25.2\log4j-core-2.25.2.jar;D:\Minecraft\game\libraries\org\apache\logging\log4j\log4j-slf4j2-impl\2.25.2\log4j-slf4j2-impl-2.25.2.jar;D:\Minecraft\game\libraries\org\jcraft\jorbis\0.0.17\jorbis-0.0.17.jar;D:\Minecraft\game\libraries\org\joml\joml\1.10.8\joml-1.10.8.jar;D:\Minecraft\game\libraries\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-arm64.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-x86.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-arm64.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-x86.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-arm64.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-x86.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-arm64.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-x86.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-arm64.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-x86.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-arm64.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-x86.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-arm64.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-x86.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-arm64.jar;D:\Minecraft\game\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-x86.jar;D:\Minecraft\game\libraries\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;D:\Minecraft\game\versions\Fabric 1.21.11\Fabric 1.21.11.jar -DFabricMcEmu= net.minecraft.client.main.Main  net.fabricmc.loader.impl.launch.knot.KnotClient --username B1nladn1 --version Fabric 1.21.11 --gameDir D:\Minecraft\game\home\Fabric 1.21.11 --assetsDir D:\Minecraft\game\assets --assetIndex 29 --uuid 3c9c7dc86ebe3cd18181f5f846f775b2 --accessToken [boiiiiiiiiii] --clientId  --xuid  --versionType modified --width 925 --height 530
+> [MinecraftLauncher] Removing undesirable mods. Disable this feature in config file if needed.
+> [MinecraftLauncher] Starting Fabric 1.21.11
+> [MinecraftLauncher] Launching in: D:\Minecraft\game\home\Fabric 1.21.11
+> [JavaProcessLauncher] Using @argfile, path: C:\Users\Eldor\AppData\Local\Temp\ll16425190538943337520args, charset: windows-1252
+> [MinecraftLauncher] Post-launch actions are proceeding
+> [MinecraftLauncher] Waiting child process to close
+> [Stats] https://stats.llaun.ch/v2?client=bc8a0ca9-cd13-47f0-a1fd-39ff704d268d&version=1.170.2%2Blegacy&bootstrap=1.40.4%2Blegacy&brand=legacy&os=windows&locale=en_US&action=mc_launched&mc_version=Fabric%201.21.11&username=B1nladn1&account_type=plain&promotion_status=DISABLED responded with 200: ok
+>> [15:17:29] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.20.1
+>> [15:17:31] [main/INFO]: Loading 54 mods:
+>> 	- cloth-config 21.11.153
+>> 	   \-- cloth-basic-math 0.6.1
+>> 	- dnstnotb 1.0.0
+>> 	   \-- io_github_givimad_whisper-jni 1.6.1
+>> 	- fabric-api 0.141.6+1.21.11
+>> 	   |-- fabric-api-base 1.0.5+4ebb5c083e
+>> 	   |-- fabric-api-lookup-api-v1 1.6.114+20dc27073e
+>> 	   |-- fabric-biome-api-v1 17.1.1+4fc5413f3e
+>> 	   |-- fabric-block-api-v1 1.1.10+4ebb5c083e
+>> 	   |-- fabric-block-view-api-v2 1.0.39+4ebb5c083e
+>> 	   |-- fabric-command-api-v2 2.4.7+6b42a6003e
+>> 	   |-- fabric-content-registries-v0 10.2.14+4fc5413f3e
+>> 	   |-- fabric-convention-tags-v1 2.1.55+7f945d5b3e
+>> 	   |-- fabric-convention-tags-v2 2.17.3+8ef948ba3e
+>> 	   |-- fabric-crash-report-info-v1 0.3.23+4ebb5c083e
+>> 	   |-- fabric-data-attachment-api-v1 1.8.48+eed0806f3e
+>> 	   |-- fabric-data-generation-api-v1 23.5.0+88d7da613e
+>> 	   |-- fabric-dimensions-v1 4.0.28+4fc5413f3e
+>> 	   |-- fabric-entity-events-v1 3.1.1+1d0ab4303e
+>> 	   |-- fabric-events-interaction-v0 4.1.1+3b89ecf63e
+>> 	   |-- fabric-game-rule-api-v1 2.0.3+4fc5413f3e
+>> 	   |-- fabric-item-api-v1 11.6.0+67f17bb43e
+>> 	   |-- fabric-item-group-api-v1 4.2.36+4fc5413f3e
+>> 	   |-- fabric-key-binding-api-v1 1.1.7+4fc5413f3e
+>> 	   |-- fabric-lifecycle-events-v1 2.6.15+4ebb5c083e
+>> 	   |-- fabric-loot-api-v2 3.0.73+3f89f5a53e
+>> 	   |-- fabric-loot-api-v3 2.0.20+78c8b4663e
+>> 	   |-- fabric-message-api-v1 6.1.12+4ebb5c083e
+>> 	   |-- fabric-model-loading-api-v1 6.0.15+4fc5413f3e
+>> 	   |-- fabric-networking-api-v1 5.1.6+6b6d71a53e
+>> 	   |-- fabric-object-builder-api-v1 21.1.40+4fc5413f3e
+>> 	   |-- fabric-particles-v1 4.2.12+4fc5413f3e
+>> 	   |-- fabric-recipe-api-v1 8.2.4+4ebb5c083e
+>> 	   |-- fabric-registry-sync-v0 6.2.6+1718722b3e
+>> 	   |-- fabric-renderer-api-v1 8.0.3+f4ffd2e53e
+>> 	   |-- fabric-renderer-indigo 5.0.3+f4ffd2e53e
+>> 	   |-- fabric-rendering-fluids-v1 3.1.43+4ebb5c083e
+>> 	   |-- fabric-rendering-v1 16.2.10+0290ad933e
+>> 	   |-- fabric-resource-conditions-api-v1 5.0.35+4fc5413f3e
+>> 	   |-- fabric-resource-loader-v0 3.3.4+4fc5413f3e
+>> 	   |-- fabric-resource-loader-v1 1.0.10+78c8b4663e
+>> 	   |-- fabric-screen-api-v1 3.1.7+4ebb5c083e
+>> 	   |-- fabric-screen-handler-api-v1 1.3.162+4fc5413f3e
+>> 	   |-- fabric-serialization-api-v1 1.0.5+4ebb5c083e
+>> 	   |-- fabric-sound-api-v1 1.0.51+4fc5413f3e
+>> 	   |-- fabric-tag-api-v1 1.3.0+88d7da613e
+>> 	   |-- fabric-transfer-api-v1 6.0.25+4fc5413f3e
+>> 	   \-- fabric-transitive-access-wideners-v1 7.1.0+014c8cec3e
+>> 	- fabricloader 0.20.1
+>> 	   \-- mixinextras 0.5.5
+>> 	- java 21
+>> 	- minecraft 1.21.11
+>> 	- modmenu 17.0.1
+>> 	- placeholder-api 2.8.2+1.21.10
+>> [15:17:31] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/D:/Minecraft/game/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
+>> [15:17:38] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+>> [15:17:40] [Datafixer Bootstrap/INFO]: 287 Datafixer optimizations took 352 milliseconds
+>> [15:17:57] [Render thread/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+>> [15:17:57] [Render thread/INFO]: Setting user: B1nladn1
+>> [15:17:57] [Render thread/INFO]: <3 = <3
+>> [15:17:57] [Render thread/INFO]: dnstnotb client init...
+>> [15:17:58] [Render thread/INFO]: [Indigo] Registering Indigo renderer!
+>> [15:17:58] [Download-2/ERROR]: Failed to fetch user properties
+>> com.mojang.authlib.exceptions.InvalidCredentialsException: Status: 401
+>> 	at knot//com.mojang.authlib.exceptions.MinecraftClientHttpException.toAuthenticationException(MinecraftClientHttpException.java:59)
+>> 	at knot//com.mojang.authlib.yggdrasil.YggdrasilUserApiService.fetchProperties(YggdrasilUserApiService.java:150)
+>> 	at knot//net.minecraft.class_310.method_55608(class_310.java:457)
+>> 	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+>> 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+>> 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+>> 	at java.base/java.lang.Thread.run(Thread.java:1583)
+>> Caused by: com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 401
+>> 	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:103)
+>> 	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56)
+>> 	at knot//com.mojang.authlib.yggdrasil.YggdrasilUserApiService.fetchProperties(YggdrasilUserApiService.java:121)
+>> 	... 5 more
+>> [15:17:58] [Render thread/INFO]: Checking mod updates...
+>> [15:17:59] [Render thread/INFO]: Backend library: LWJGL version 3.3.3-snapshot
+>> [15:18:00] [Render thread/INFO]: Using optional rendering extensions: GL_ARB_buffer_storage, GL_KHR_debug, GL_ARB_vertex_attrib_binding, GL_ARB_direct_state_access, GL_EXT_texture_filter_anisotropic
+>> [15:18:02] [Render thread/INFO]: Reloading ResourceManager: vanilla, cloth-config, dnstnotb, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-view-api-v2, fabric-command-api-v2, fabric-content-registries-v0, fabric-convention-tags-v1, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-item-api-v1, fabric-item-group-api-v1, fabric-key-binding-api-v1, fabric-lifecycle-events-v1, fabric-loot-api-v2, fabric-loot-api-v3, fabric-message-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-screen-handler-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, modmenu, placeholder-api
+>> [15:18:02] [Download-2/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 3c9c7dc86ebe3cd18181f5f846f775b2
+>> [15:18:02] [Download-2/ERROR]: Failed to fetch Realms feature flags
+>> net.minecraft.class_4355: Realms authentication error with message 'java.lang.RuntimeException: Failed to parse into SignedJWT: 3c9c7dc86ebe3cd18181f5f846f775b2'
+>> 	at knot//net.minecraft.class_4341.method_20998(class_4341.java:526)
+>> 	at knot//net.minecraft.class_4341.method_68466(class_4341.java:186)
+>> 	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+>> 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+>> 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+>> 	at java.base/java.lang.Thread.run(Thread.java:1583)
+>> [15:18:02] [Render thread/INFO]: dnstnotb client started, initializing whisper controller...
+>> [15:18:02] [Render thread/INFO]: Starting whisper with model='ggml-medium.bin', mic='MC-PW13', lang='en'
+>> [15:18:04] [Worker-Main-6/INFO]: Found unifont_all_no_pua-17.0.01.hex, loading
+>> [15:18:04] [Worker-Main-4/INFO]: Found unifont_pua-17.0.01.hex, loading
+>> [15:18:05] [Worker-Main-6/INFO]: Found unifont_jp_patch-17.0.01.hex, loading
+>> whisper_init_from_file_with_params_no_state: loading model from 'D:\Minecraft\game\home\Fabric 1.21.11\.dnstnotb-models\ggml-medium.bin'
+>> whisper_init_with_params_no_state: use gpu    = 1
+>> whisper_init_with_params_no_state: flash attn = 0
+>> whisper_init_with_params_no_state: gpu_device = 0
+>> whisper_init_with_params_no_state: dtw        = 0
+>> whisper_model_load: loading model
+>> whisper_model_load: n_vocab       = 51865
+>> whisper_model_load: n_audio_ctx   = 1500
+>> whisper_model_load: n_audio_state = 1024
+>> whisper_model_load: n_audio_head  = 16
+>> whisper_model_load: n_audio_layer = 24
+>> whisper_model_load: n_text_ctx    = 448
+>> whisper_model_load: n_text_state  = 1024
+>> whisper_model_load: n_text_head   = 16
+>> whisper_model_load: n_text_layer  = 24
+>> whisper_model_load: n_mels        = 80
+>> whisper_model_load: ftype         = 1
+>> whisper_model_load: qntvr         = 0
+>> whisper_model_load: type          = 4 (medium)
+>> whisper_model_load: adding 1608 extra tokens
+>> whisper_model_load: n_langs       = 99
+>> whisper_backend_init: using CUDA backend
+>> ggml_cuda_init: GGML_CUDA_FORCE_MMQ:   no
+>> ggml_cuda_init: CUDA_USE_TENSOR_CORES: yes
+>> ggml_cuda_init: found 1 CUDA devices:
+>>   Device 0: NVIDIA GeForce RTX 3050, compute capability 8.6, VMM: yes
+>> whisper_model_load:    CUDA0 total size =  1533.14 MB
+>> whisper_model_load: model size    = 1533.14 MB
+>> whisper_init_state: kv self size  =  150.99 MB
+>> whisper_init_state: kv cross size =  150.99 MB
+>> whisper_init_state: kv pad  size  =    6.29 MB
+>> whisper_init_state: compute buffer (conv)   =   28.68 MB
+>> whisper_init_state: compute buffer (encode) =  594.22 MB
+>> whisper_init_state: compute buffer (cross)  =    7.85 MB
+>> whisper_init_state: compute buffer (decode) =  142.09 MB
+>> [15:18:30] [Render thread/INFO]: Whisper model loaded: ggml-medium.bin
+>> [15:18:30] [Render thread/INFO]: [debug] whisper system info: AVX = 1 | AVX2 = 1 | AVX512 = 0 | FMA = 1 | NEON = 0 | ARM_FMA = 0 | METAL = 0 | F16C = 1 | FP16_VA = 0 | WASM_SIMD = 0 | BLAS = 1 | SSE3 = 1 | SSSE3 = 1 | VSX = 0 | CUDA = 1 | COREML = 0 | OPENVINO = 0
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]: Always-on transcriber started. micFilter='MC-PW13', lang='en'
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]: Input devices:
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Port P27FBA-RX (NVIDIA High Definiti | Port Mixer
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Port Наушники (MC-PW13) | Port Mixer
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Port Динамики (Steam Streaming Speak | Port Mixer
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Port Динамики (High Definition Audio | Port Mixer
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Port Динамики (Steam Streaming Micro | Port Mixer
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Port Virtual Speakers (Virtual Speak | Port Mixer
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Port CABLE In 16ch (VB-Audio Virtual | Port Mixer
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Port CABLE Input (VB-Audio Virtual C | Port Mixer
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Port Микрофон (Steam Streaming Micro | Port Mixer
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Port CABLE Output (VB-Audio Virtual  | Port Mixer
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Port Virtual Mic (Virtual Mic for Au | Port Mixer
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Port Микрофон (MC-PW13) | Port Mixer
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Primary Sound Capture Driver | Direct Audio Device: DirectSound Capture
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Микрофон (MC-PW13) | Direct Audio Device: DirectSound Capture
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Микрофон (Steam Streaming Microphone) | Direct Audio Device: DirectSound Capture
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - CABLE Output (VB-Audio Virtual Cable) | Direct Audio Device: DirectSound Capture
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]:  - Virtual Mic (Virtual Mic for AudioRelay) | Direct Audio Device: DirectSound Capture
+>> [15:18:30] [dnstnotb-whisper-transcriber/INFO]: [debug] microphone opened: Микрофон (MC-PW13) (Direct Audio Device: DirectSound Capture)
+>> [15:18:30] [Render thread/INFO]: OpenAL initialized on device OpenAL Soft on P27FBA-RX (NVIDIA High Definition Audio)
+>> [15:18:30] [Render thread/INFO]: Sound engine started
+>> [15:18:30] [Render thread/INFO]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 2048x1024x0 minecraft:textures/atlas/armor_trims.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 512x512x0 minecraft:textures/atlas/beds.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 512x256x0 minecraft:textures/atlas/signs.png-atlas
+>> [15:18:30] [Render thread/INFO]: Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+>> [15:18:32] [IO-Worker-1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 3c9c7dc86ebe3cd18181f5f846f775b2
+>> [15:18:32] [IO-Worker-1/ERROR]: Couldn't connect to realms
+>> net.minecraft.class_4355: Realms authentication error with message 'java.lang.RuntimeException: Failed to parse into SignedJWT: 3c9c7dc86ebe3cd18181f5f846f775b2'
+>> 	at knot//net.minecraft.class_4341.method_20998(class_4341.java:526)
+>> 	at knot//net.minecraft.class_4341.method_21027(class_4341.java:307)
+>> 	at knot//net.minecraft.class_8647.method_52627(class_8647.java:48)
+>> 	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+>> 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+>> 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+>> 	at java.base/java.lang.Thread.run(Thread.java:1583)
+>> [15:19:03] [Render thread/WARN]: Warning! Mod dnstnotb has a broken icon, loading default icon
+>> [15:19:18] [Render thread/INFO]: Loaded 1470 recipes
+>> [15:19:18] [Render thread/INFO]: Loaded 1584 advancements
+>> [15:19:23] [Render thread/INFO]: Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+>> [15:19:23] [Render thread/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 932.9 μs
+>> [15:19:23] [Server thread/INFO]: Starting integrated minecraft server version 1.21.11
+>> [15:19:23] [Server thread/INFO]: Generating keypair
+>> [15:19:24] [Server thread/INFO]: Selecting global world spawn...
+>> [15:19:26] [Server thread/INFO]: Loading 0 persistent chunks...
+>> [15:19:26] [Server thread/INFO]: Preparing spawn area: 16%
+>> [15:19:28] [Server thread/INFO]: Loading 47 chunks for player spawn...
+>> [15:19:28] [Server thread/INFO]: Preparing spawn area: 16%
+>> [15:19:28] [Server thread/INFO]: Preparing spawn area: 16%
+>> [15:19:28] [Server thread/INFO]: Preparing spawn area: 16%
+>> [15:19:28] [Server thread/INFO]: Preparing spawn area: 16%
+>> [15:19:28] [Server thread/INFO]: Preparing spawn area: 16%
+>> [15:19:28] [Server thread/INFO]: Preparing spawn area: 16%
+>> [15:19:28] [Server thread/INFO]: Preparing spawn area: 16%
+>> [15:19:28] [Server thread/INFO]: Preparing spawn area: 16%
+>> [15:19:28] [Server thread/INFO]: Preparing spawn area: 16%
+>> [15:19:29] [Server thread/INFO]: Preparing spawn area: 29%
+>> [15:19:29] [Server thread/INFO]: Preparing spawn area: 29%
+>> [15:19:30] [Server thread/INFO]: Preparing spawn area: 31%
+>> [15:19:30] [Server thread/INFO]: Preparing spawn area: 57%
+>> [15:19:30] [Server thread/INFO]: Time elapsed: 6907 ms
+>> [15:19:31] [Server thread/INFO]: B1nladn1[local:E:4c0a4414] logged in with entity id 17 at (15.5, 71.0, -47.5)
+>> [15:19:31] [Server thread/INFO]: B1nladn1 joined the game
+>> [15:19:31] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 924 ms for 2.86 s audio -> '(thumping)'
+>> [15:19:31] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: (thumping)
+>> [15:19:31] [Server thread/INFO]: Changing view distance to 16, from 10
+>> [15:19:31] [Server thread/INFO]: Changing simulation distance to 12, from 0
+>> [15:19:31] [Render thread/INFO]: Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+>> [15:19:31] [Render thread/INFO]: Loaded 2 advancements
+>> [15:19:31] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fdebug on §8(edit §7dnstnotb-debug.properties§8)
+>> [15:19:31] [Render thread/INFO]: [System] [CHAT]  §7model §fmedium§7  lang §fen§7  threshold §f0.012
+>> [15:19:31] [Render thread/INFO]: [System] [CHAT]  §7build flags §fAVX AVX2 FMA F16C BLAS SSE3 SSSE3 CUDA
+>> [15:19:31] [Render thread/INFO]: [System] [CHAT]  §7mic §fМикрофон (MC-PW13) (Direct Audio Device: DirectSound Capture)
+>> [15:19:31] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"(thumping)" §8| §7no block name§8| §7924 ms (0.32x)
+>> [15:19:31] [Render thread/INFO]: Resizing Dynamic Transforms UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+>> [15:19:32] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 2 reached during a single frame. New capacity will be 8.
+>> [15:19:32] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+>> [15:19:33] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 16 reached during a single frame. New capacity will be 32.
+>> [15:19:33] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 1036 ms for 0.30 s audio -> '[BLANK_AUDIO]'
+>> [15:19:33] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: [BLANK_AUDIO]
+>> [15:19:33] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"[BLANK_AUDIO]" §8| §7no block name§8| §71036 ms (3.45x)
+>> [15:19:34] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 32 reached during a single frame. New capacity will be 64.
+>> [15:19:36] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 64 reached during a single frame. New capacity will be 128.
+>> [15:19:39] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 128 reached during a single frame. New capacity will be 256.
+>> [15:19:41] [Server thread/INFO]: [B1nladn1: Set own game mode to Creative Mode]
+>> [15:19:41] [Render thread/INFO]: [System] [CHAT] Set own game mode to Creative Mode
+>> [15:19:46] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 256 reached during a single frame. New capacity will be 512.
+>> [15:20:02] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 512 reached during a single frame. New capacity will be 1024.
+>> [15:20:02] [Render thread/INFO]: Loaded 12 advancements
+>> [15:20:03] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 712 ms for 0.34 s audio -> 'This is--'
+>> [15:20:03] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: This is--
+>> [15:20:03] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"This is--" §8| §7no block name§8| §7712 ms (2.09x)
+>> [15:20:21] [Render thread/WARN]: Unable to play empty soundEvent: minecraft:entity.salmon.ambient
+>> [15:20:45] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 511 ms for 0.20 s audio -> 'Yeah.'
+>> [15:20:45] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: Yeah.
+>> [15:20:45] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"Yeah." §8| §7no block name§8| §7511 ms (2.55x)
+>> [15:20:46] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 508 ms for 0.30 s audio -> 'Look at this.'
+>> [15:20:46] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: Look at this.
+>> [15:20:46] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"Look at this." §8| §7no block name§8| §7508 ms (1.69x)
+>> [15:20:47] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 484 ms for 0.36 s audio -> 'water.'
+>> [15:20:47] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: water.
+>> [15:20:47] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:water
+>> [15:20:47] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:water_cauldron
+>> [15:20:47] [Server thread/INFO]: Removed 715 of minecraft:water in chunk [-3, 3] for B1nladn1
+>> [15:20:47] [Server thread/INFO]: Removed 0 of minecraft:water_cauldron in chunk [-3, 3] for B1nladn1
+>> [15:20:47] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"water." §8| §a2 block match§8| §7484 ms (1.34x)
+>> [15:20:52] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 830 ms for 1.78 s audio -> 'Oh no, it's not working, the water is.'
+>> [15:20:52] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: Oh no, it's not working, the water is.
+>> [15:20:52] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:lily_of_the_valley
+>> [15:20:52] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:water
+>> [15:20:52] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:potted_lily_of_the_valley
+>> [15:20:52] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:water_cauldron
+>> [15:20:52] [Server thread/INFO]: Removed 0 of minecraft:lily_of_the_valley in chunk [-3, 2] for B1nladn1
+>> [15:20:52] [Server thread/INFO]: Removed 4219 of minecraft:water in chunk [-3, 2] for B1nladn1
+>> [15:20:52] [Server thread/INFO]: Removed 0 of minecraft:potted_lily_of_the_valley in chunk [-3, 2] for B1nladn1
+>> [15:20:52] [Server thread/INFO]: Removed 0 of minecraft:water_cauldron in chunk [-3, 2] for B1nladn1
+>> [15:20:52] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"Oh no, it's not working, the water is." §8| §a4 block match§8| §7830 ms (0.47x)
+>> [15:20:59] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 508 ms for 0.82 s audio -> '- Oh, dude.'
+>> [15:20:59] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: - Oh, dude.
+>> [15:20:59] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"- Oh, dude." §8| §7no block name§8| §7508 ms (0.62x)
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 617 ms for 1.18 s audio -> 'that's a lot of dirt'
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: that's a lot of dirt
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:emerald_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:redstone_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:gold_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:dirt
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:rooted_dirt
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:raw_copper_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:raw_gold_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:diamond_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:potted_lily_of_the_valley
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:bamboo_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:dirt_path
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:lapis_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:coal_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:iron_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:resin_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:lily_of_the_valley
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:waxed_copper_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:stripped_bamboo_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:netherite_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:coarse_dirt
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:amethyst_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:copper_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:quartz_block
+>> [15:21:03] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:raw_iron_block
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:emerald_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:redstone_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:gold_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 1227 of minecraft:dirt in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:rooted_dirt in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:raw_copper_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:raw_gold_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:diamond_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:potted_lily_of_the_valley in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:bamboo_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:dirt_path in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:lapis_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:coal_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:iron_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:resin_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:lily_of_the_valley in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:waxed_copper_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:stripped_bamboo_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:netherite_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:coarse_dirt in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:amethyst_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:copper_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:quartz_block in chunk [-6, 0] for B1nladn1
+>> [15:21:03] [Server thread/INFO]: Removed 0 of minecraft:raw_iron_block in chunk [-6, 0] for B1nladn1
+>> [15:21:04] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"that's a lot of dirt" §8| §a24 block match§8| §7617 ms (0.52x)
+>> [15:21:09] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 543 ms for 0.20 s audio -> 'Cross.'
+>> [15:21:09] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: Cross.
+>> [15:21:09] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"Cross." §8| §7no block name§8| §7543 ms (2.72x)
+>> [15:21:11] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 455 ms for 0.38 s audio -> 'across.'
+>> [15:21:11] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: across.
+>> [15:21:12] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"across." §8| §7no block name§8| §7455 ms (1.20x)
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 655 ms for 1.66 s audio -> 'That's some really green grass.'
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: That's some really green grass.
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_carpet
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_wall_banner
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_concrete
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_banner
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:grass_block
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:tall_grass
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_candle
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_stained_glass
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:tall_dry_grass
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_glazed_terracotta
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_stained_glass_pane
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:short_grass
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_concrete_powder
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_terracotta
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_bed
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_wool
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_shulker_box
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:green_candle_cake
+>> [15:21:17] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:short_dry_grass
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_carpet in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_wall_banner in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_concrete in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_banner in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 251 of minecraft:grass_block in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:tall_grass in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_candle in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_stained_glass in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:tall_dry_grass in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_glazed_terracotta in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_stained_glass_pane in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:short_grass in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_concrete_powder in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_terracotta in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_bed in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_wool in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_shulker_box in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:green_candle_cake in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Server thread/INFO]: Removed 0 of minecraft:short_dry_grass in chunk [-6, 0] for B1nladn1
+>> [15:21:17] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"That's some really green grass." §8| §a19 block match§8| §7655 ms (0.39x)
+>> [15:21:17] [Render thread/INFO]: Loaded 14 advancements
+>> [15:21:19] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 504 ms for 0.26 s audio -> '[MUSIC]'
+>> [15:21:19] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: [MUSIC]
+>> [15:21:19] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"[MUSIC]" §8| §7no block name§8| §7504 ms (1.94x)
+>> [15:21:23] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 677 ms for 0.26 s audio -> 'Don't forget to subscribe!'
+>> [15:21:23] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: Don't forget to subscribe!
+>> [15:21:23] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"Don't forget to subscribe!" §8| §7no block name§8| §7677 ms (2.60x)
+>> [15:21:28] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 701 ms for 0.24 s audio -> 'Don't forget to subscribe!'
+>> [15:21:28] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: Don't forget to subscribe!
+>> [15:21:28] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"Don't forget to subscribe!" §8| §7no block name§8| §7701 ms (2.92x)
+>> [15:21:32] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 625 ms for 0.42 s audio -> '♪ Don't ♪'
+>> [15:21:32] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: ♪ Don't ♪
+>> [15:21:32] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"♪ Don't ♪" §8| §7no block name§8| §7625 ms (1.49x)
+>> [15:21:34] [Render thread/INFO]: Loaded 16 advancements
+>> [15:21:35] [Render thread/INFO]: Loaded 18 advancements
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 561 ms for 0.90 s audio -> 'really hard stone.'
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: really hard stone.
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:infested_chiseled_stone_bricks
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:end_stone
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:smooth_stone_slab
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:stone_button
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:infested_stone
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:stone_pressure_plate
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:stone_bricks
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:infested_cracked_stone_bricks
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:stone_brick_wall
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:smooth_stone
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:end_stone_brick_stairs
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:stone
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:mossy_stone_brick_stairs
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:end_stone_brick_slab
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:end_stone_brick_wall
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:cracked_stone_bricks
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:infested_stone_bricks
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:stone_brick_slab
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:infested_mossy_stone_bricks
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:mossy_stone_bricks
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:end_stone_bricks
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:mossy_stone_brick_slab
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:stone_brick_stairs
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:stone_stairs
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:stone_slab
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:chiseled_stone_bricks
+>> [15:21:37] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:mossy_stone_brick_wall
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:infested_chiseled_stone_bricks in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:end_stone in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:smooth_stone_slab in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:stone_button in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:infested_stone in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:stone_pressure_plate in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:stone_bricks in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:infested_cracked_stone_bricks in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:stone_brick_wall in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:smooth_stone in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:end_stone_brick_stairs in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"really hard stone." §8| §a27 block match§8| §7561 ms (0.62x)
+>> [15:21:37] [Server thread/INFO]: Removed 10327 of minecraft:stone in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:mossy_stone_brick_stairs in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:end_stone_brick_slab in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:end_stone_brick_wall in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:cracked_stone_bricks in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:infested_stone_bricks in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:stone_brick_slab in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:infested_mossy_stone_bricks in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:mossy_stone_bricks in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:end_stone_bricks in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:mossy_stone_brick_slab in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:stone_brick_stairs in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:stone_stairs in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:stone_slab in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:chiseled_stone_bricks in chunk [-6, 0] for B1nladn1
+>> [15:21:37] [Server thread/INFO]: Removed 0 of minecraft:mossy_stone_brick_wall in chunk [-6, 0] for B1nladn1
+>> [15:21:38] [Render thread/INFO]: Loaded 21 advancements
+>> [15:21:41] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 578 ms for 0.42 s audio -> 'and decide.'
+>> [15:21:41] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: and decide.
+>> [15:21:41] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"and decide." §8| §7no block name§8| §7578 ms (1.38x)
+>> [15:21:46] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 587 ms for 0.58 s audio -> 'and decide.'
+>> [15:21:46] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: and decide.
+>> [15:21:46] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"and decide." §8| §7no block name§8| §7587 ms (1.01x)
+>> [15:21:49] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 519 ms for 0.54 s audio -> 'and design.'
+>> [15:21:49] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: and design.
+>> [15:21:49] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"and design." §8| §7no block name§8| §7519 ms (0.96x)
+>> [15:21:52] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 541 ms for 0.24 s audio -> 'are.'
+>> [15:21:52] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: are.
+>> [15:21:52] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"are." §8| §7no block name§8| §7541 ms (2.25x)
+>> [15:21:54] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 550 ms for 0.28 s audio -> 'I don't know.'
+>> [15:21:54] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: I don't know.
+>> [15:21:54] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"I don't know." §8| §7no block name§8| §7550 ms (1.96x)
+>> [15:21:57] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 585 ms for 0.34 s audio -> 'I don't know.'
+>> [15:21:57] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: I don't know.
+>> [15:21:57] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"I don't know." §8| §7no block name§8| §7585 ms (1.72x)
+>> [15:22:00] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 489 ms for 0.32 s audio -> 'I don't know.'
+>> [15:22:00] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: I don't know.
+>> [15:22:00] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"I don't know." §8| §7no block name§8| §7489 ms (1.53x)
+>> [15:22:06] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 710 ms for 0.32 s audio -> 'deep slay.'
+>> [15:22:06] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: deep slay.
+>> [15:22:06] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"deep slay." §8| §7no block name§8| §7710 ms (2.22x)
+>> [15:22:09] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 590 ms for 0.58 s audio -> 'deep slay.'
+>> [15:22:09] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: deep slay.
+>> [15:22:09] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"deep slay." §8| §7no block name§8| §7590 ms (1.02x)
+>> [15:22:12] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 592 ms for 0.72 s audio -> 'Deep Slay.'
+>> [15:22:12] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: Deep Slay.
+>> [15:22:12] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"Deep Slay." §8| §7no block name§8| §7592 ms (0.82x)
+>> [15:22:15] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 568 ms for 0.20 s audio -> '[BLANK_AUDIO]'
+>> [15:22:15] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: [BLANK_AUDIO]
+>> [15:22:15] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"[BLANK_AUDIO]" §8| §7no block name§8| §7568 ms (2.84x)
+>> [15:22:18] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 581 ms for 0.50 s audio -> 'sleep sleep'
+>> [15:22:18] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: sleep sleep
+>> [15:22:18] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"sleep sleep" §8| §7no block name§8| §7581 ms (1.16x)
+>> [15:22:23] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 523 ms for 0.20 s audio -> '- Okay.'
+>> [15:22:23] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: - Okay.
+>> [15:22:23] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"- Okay." §8| §7no block name§8| §7523 ms (2.61x)
+>> [15:22:27] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 1225 ms for 0.22 s audio -> 'or.'
+>> [15:22:27] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: or.
+>> [15:22:27] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"or." §8| §7no block name§8| §71225 ms (5.57x)
+>> [15:22:32] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 677 ms for 0.58 s audio -> 'that's a close.'
+>> [15:22:32] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: that's a close.
+>> [15:22:32] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"that's a close." §8| §7no block name§8| §7677 ms (1.17x)
+>> [15:22:34] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 536 ms for 0.28 s audio -> 'Cool.'
+>> [15:22:34] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: Cool.
+>> [15:22:35] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"Cool." §8| §7no block name§8| §7536 ms (1.91x)
+>> [15:22:37] [Server thread/INFO]: Saving and pausing game...
+>> [15:22:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+>> [15:22:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+>> [15:22:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+>> [15:22:56] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 656 ms for 0.24 s audio -> '[BLANK_AUDIO]'
+>> [15:22:56] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: [BLANK_AUDIO]
+>> [15:22:56] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"[BLANK_AUDIO]" §8| §7no block name§8| §7656 ms (2.73x)
+>> [15:23:01] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 608 ms for 0.46 s audio -> 'Bye...'
+>> [15:23:01] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: Bye...
+>> [15:23:01] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"Bye..." §8| §7no block name§8| §7608 ms (1.32x)
+>> [15:23:03] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 523 ms for 0.92 s audio -> 'This is a grand--'
+>> [15:23:03] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: This is a grand--
+>> [15:23:03] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"This is a grand--" §8| §7no block name§8| §7523 ms (0.57x)
+>> [15:23:05] [Render thread/INFO]: Loaded 31 advancements
+>> [15:23:07] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 680 ms for 0.54 s audio -> 'And the sun.'
+>> [15:23:07] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: And the sun.
+>> [15:23:07] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:lily_of_the_valley
+>> [15:23:07] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:potted_lily_of_the_valley
+>> [15:23:07] [Server thread/INFO]: Removed 0 of minecraft:lily_of_the_valley in chunk [-6, 0] for B1nladn1
+>> [15:23:07] [Server thread/INFO]: Removed 0 of minecraft:potted_lily_of_the_valley in chunk [-6, 0] for B1nladn1
+>> [15:23:07] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"And the sun." §8| §a2 block match§8| §7680 ms (1.26x)
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 781 ms for 0.74 s audio -> 'And the sign.'
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: And the sign.
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:oak_wall_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:birch_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:dark_oak_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:acacia_wall_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:jungle_wall_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:pale_oak_wall_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:mangrove_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:spruce_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:cherry_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:spruce_wall_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:spruce_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:oak_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:bamboo_wall_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:spruce_wall_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:birch_wall_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:warped_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:warped_wall_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:bamboo_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:pale_oak_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:oak_wall_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:dark_oak_wall_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:birch_wall_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:acacia_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:bamboo_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:pale_oak_wall_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:pale_oak_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:lily_of_the_valley
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:acacia_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:crimson_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:mangrove_wall_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:crimson_wall_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:crimson_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:dark_oak_wall_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:warped_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:dark_oak_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:mangrove_wall_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:acacia_wall_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:jungle_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:potted_lily_of_the_valley
+>> [15:23:10] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"And the sign." §8| §a50 block match§8| §7781 ms (1.06x)
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:crimson_wall_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:warped_wall_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:cherry_wall_hanging_sign
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:oak_wall_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:birch_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:oak_hanging_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:mangrove_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:cherry_wall_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:jungle_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:cherry_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:jungle_wall_sign
+>> [15:23:10] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:bamboo_wall_sign
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:birch_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:dark_oak_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:acacia_wall_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:jungle_wall_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:pale_oak_wall_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:mangrove_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:spruce_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:cherry_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:spruce_wall_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:spruce_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:oak_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:bamboo_wall_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:spruce_wall_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:birch_wall_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:warped_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:warped_wall_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:bamboo_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:pale_oak_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:oak_wall_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:dark_oak_wall_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:birch_wall_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:acacia_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:bamboo_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:pale_oak_wall_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:pale_oak_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:lily_of_the_valley in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:acacia_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:crimson_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:mangrove_wall_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:crimson_wall_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:crimson_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:dark_oak_wall_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:warped_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:dark_oak_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:mangrove_wall_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:acacia_wall_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:jungle_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:potted_lily_of_the_valley in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:crimson_wall_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:warped_wall_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:cherry_wall_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:birch_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:oak_hanging_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:mangrove_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:cherry_wall_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:jungle_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:cherry_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:jungle_wall_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:10] [Server thread/INFO]: Removed 0 of minecraft:bamboo_wall_sign in chunk [-6, 0] for B1nladn1
+>> [15:23:14] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 603 ms for 0.96 s audio -> 'undesired.'
+>> [15:23:14] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: undesired.
+>> [15:23:14] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"undesired." §8| §7no block name§8| §7603 ms (0.63x)
+>> [15:23:21] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 631 ms for 1.10 s audio -> 'That's Iron O.'
+>> [15:23:21] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: That's Iron O.
+>> [15:23:21] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:iron_door
+>> [15:23:21] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:iron_chain
+>> [15:23:21] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:iron_ore
+>> [15:23:21] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:deepslate_iron_ore
+>> [15:23:21] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:iron_bars
+>> [15:23:21] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:jack_o_lantern
+>> [15:23:21] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:iron_block
+>> [15:23:21] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:iron_trapdoor
+>> [15:23:21] [dnstnotb-whisper-transcriber/INFO]: Sent clear request for: minecraft:raw_iron_block
+>> [15:23:21] [Server thread/INFO]: Removed 0 of minecraft:iron_door in chunk [-6, 0] for B1nladn1
+>> [15:23:21] [Server thread/INFO]: Removed 0 of minecraft:iron_chain in chunk [-6, 0] for B1nladn1
+>> [15:23:21] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"That's Iron O." §8| §a9 block match§8| §7631 ms (0.57x)
+>> [15:23:21] [Server thread/INFO]: Removed 53 of minecraft:iron_ore in chunk [-6, 0] for B1nladn1
+>> [15:23:21] [Server thread/INFO]: Removed 7 of minecraft:deepslate_iron_ore in chunk [-6, 0] for B1nladn1
+>> [15:23:21] [Server thread/INFO]: Removed 0 of minecraft:iron_bars in chunk [-6, 0] for B1nladn1
+>> [15:23:21] [Server thread/INFO]: Removed 0 of minecraft:jack_o_lantern in chunk [-6, 0] for B1nladn1
+>> [15:23:21] [Server thread/INFO]: Removed 0 of minecraft:iron_block in chunk [-6, 0] for B1nladn1
+>> [15:23:21] [Server thread/INFO]: Removed 0 of minecraft:iron_trapdoor in chunk [-6, 0] for B1nladn1
+>> [15:23:21] [Server thread/INFO]: Removed 0 of minecraft:raw_iron_block in chunk [-6, 0] for B1nladn1
+>> [15:23:27] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 568 ms for 0.34 s audio -> 'deep sleep.'
+>> [15:23:27] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: deep sleep.
+>> [15:23:27] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"deep sleep." §8| §7no block name§8| §7568 ms (1.67x)
+>> [15:23:30] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 434 ms for 0.60 s audio -> 'Deep Slay.'
+>> [15:23:30] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: Deep Slay.
+>> [15:23:30] [Render thread/INFO]: [System] [CHAT] §b[dnstnotb] §fheard: §e"Deep Slay." §8| §7no block name§8| §7434 ms (0.72x)
+>> [15:23:31] [Server thread/INFO]: Saving and pausing game...
+>> [15:23:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+>> [15:23:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+>> [15:23:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+>> [15:23:33] [Server thread/INFO]: B1nladn1 lost connection: Disconnected
+>> [15:23:33] [Server thread/INFO]: B1nladn1 left the game
+>> [15:23:33] [Server thread/INFO]: Stopping singleplayer server as player logged out
+>> [15:23:33] [Server thread/INFO]: Stopping server
+>> [15:23:33] [Server thread/INFO]: Saving players
+>> [15:23:33] [Server thread/INFO]: Saving worlds
+>> [15:23:34] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+>> [15:23:35] [dnstnotb-whisper-transcriber/INFO]: [debug] decode 463 ms for 0.54 s audio -> 'Hi'
+>> [15:23:35] [dnstnotb-whisper-transcriber/INFO]: TRANSCRIBED MESSAGE: Hi
+>> [15:23:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+>> [15:23:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+>> [15:23:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (New World (3)): All chunks are saved
+>> [15:23:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+>> [15:23:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+>> [15:23:36] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+>> [15:25:07] [Render thread/INFO]: Stopping!
+>> [15:25:07] [Render thread/INFO]: dnstnotb client stopping, shutting down whisper...
+>> [15:25:07] [Render thread/INFO]: Stopping whisper transcriber...
+>> [15:25:07] [dnstnotb-whisper-transcriber/INFO]: Always-on transcriber stopped.
+> [MinecraftLauncher] Launcher has stopped.
+> [MinecraftLauncher] Child process closed with exit code: 0 (0x0)
+> [VersionManager] Refreshing versions locally...
+> [VersionManager] Versions has been refreshed (239 ms)
