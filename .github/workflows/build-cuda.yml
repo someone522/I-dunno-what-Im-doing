@@ -1,0 +1,61 @@
+name: Build whisper-jni with CUDA (Windows x64)
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get whisper-jni 1.6.1 (same version the mod bundles)
+        shell: bash
+        run: |
+          git clone https://github.com/GiviMAD/whisper-jni.git wj
+          cd wj
+          git checkout whisper_jni_1.6.1
+          git submodule update --init --depth 1
+          cp ../patch_build.py .
+          python patch_build.py
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Install CUDA toolkit 12.4
+        uses: Jimver/cuda-toolkit@v0.2.16
+        with:
+          cuda: "12.4.1"
+          sub-packages: '["nvcc","cudart","cublas","cublas_dev","visual_studio_integration"]'
+
+      - name: Build (static whisper.cpp inside the JNI dll, like the stock "_full" build)
+        shell: pwsh
+        env:
+          # runner's Visual Studio is newer than what CUDA 12.4's nvcc officially allows
+          CUDAFLAGS: "-allow-unsupported-compiler"
+        run: |
+          cd wj
+          cmake -B build -DBUILD_SHARED_LIBS=0
+          cmake --build build --config Release 2>&1 | Tee-Object -FilePath ../build.log
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          New-Item -ItemType Directory -Force -Path ../dist | Out-Null
+          Copy-Item build/Release/whisper-jni.dll ../dist/whisper-jni_full.dll
+          # CUDA runtime DLLs this build depends on
+          # cudart is linked statically; only cuBLAS is a separate DLL on Windows
+          foreach ($n in "cublas64_12.dll","cublasLt64_12.dll") {
+            Copy-Item "$env:CUDA_PATH/bin/$n" ../dist/
+          }
+          Get-ChildItem ../dist
+
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: whisper-jni-cuda-win-x64
+          path: dist/*
+
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: build-log
+          path: build.log
